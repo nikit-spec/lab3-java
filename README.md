@@ -4,22 +4,16 @@
 
 ## Файлы по заданиям
 
-1. [Name.java](%D0%BA%D0%BE%D0%B4/1%20%D0%B7%D0%B0%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5/Name.java) и [Person.java](%D0%BA%D0%BE%D0%B4/1%20%D0%B7%D0%B0%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5/Person.java) для подпунктов 1.7 и 1.8.
-2. [Secret.java](%D0%BA%D0%BE%D0%B4/2%20%D0%B7%D0%B0%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5/Secret.java) для подпункта 2.2.
-3. [Point3D.java](%D0%BA%D0%BE%D0%B4/3%20%D0%B7%D0%B0%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5/Point3D.java) для подпункта 3.5. Базовая точка находится в [Point.java](%D0%BA%D0%BE%D0%B4/6%20%D0%B7%D0%B0%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5/Point.java) в папке 6.
-4. [Bird.java](%D0%BA%D0%BE%D0%B4/4%20%D0%B7%D0%B0%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5/Bird.java), [Sparrow.java](%D0%BA%D0%BE%D0%B4/4%20%D0%B7%D0%B0%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5/Sparrow.java), [Cuckoo.java](%D0%BA%D0%BE%D0%B4/4%20%D0%B7%D0%B0%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5/Cuckoo.java) и [Parrot.java](%D0%BA%D0%BE%D0%B4/4%20%D0%B7%D0%B0%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5/Parrot.java) для подпункта 4.3.
-5. [Meowing.java](%D0%BA%D0%BE%D0%B4/5%20%D0%B7%D0%B0%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5/Meowing.java), [Cat.java](%D0%BA%D0%BE%D0%B4/5%20%D0%B7%D0%B0%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5/Cat.java) и [ToyCat.java](%D0%BA%D0%BE%D0%B4/5%20%D0%B7%D0%B0%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5/ToyCat.java) для подпункта 5.4. Метод `makeMeow()` находится в [Main.java](%D0%BA%D0%BE%D0%B4/7%20%D0%B7%D0%B0%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5/Main.java#L125).
-6. [Point.java](%D0%BA%D0%BE%D0%B4/6%20%D0%B7%D0%B0%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5/Point.java#L13) для подпункта 6.2. Сравнение трёхмерных точек находится в [Point3D.java](%D0%BA%D0%BE%D0%B4/3%20%D0%B7%D0%B0%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5/Point3D.java#L14) в папке 3.
-7. [City.java](%D0%BA%D0%BE%D0%B4/7%20%D0%B7%D0%B0%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5/City.java) из прошлой работы и [Main.java](%D0%BA%D0%BE%D0%B4/7%20%D0%B7%D0%B0%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5/Main.java) с точкой входа, `makeMeow()` и `power()`.
-8. Клонирование выполняется в [Point.clone()](%D0%BA%D0%BE%D0%B4/6%20%D0%B7%D0%B0%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5/Point.java#L27). Ссылка также есть в папке 8.
+Файлы по заданиям
 
-Сборка из папки `3 лаба` в PowerShell с JDK 17 или новее.
-
-```powershell
-$lab3Files = (Get-ChildItem -LiteralPath 'код' -Recurse -File -Filter '*.java').FullName
-javac --release 17 -encoding UTF-8 -d out $lab3Files
-java -cp out ru.dianin.main.Main
-```
+1. Name.java и Person.java для подпунктов 1.7 и 1.8.
+2. Secret.java для подпункта 2.2.
+3. Point3D.java для подпункта 3.5. Базовая точка находится в Point.java в строке 6.
+4. Bird.java, Sparrow.java, Cuckoo.java и Parrot.java для подпункта 4.3.
+5. Meowing.java, Cat.java и ToyCat.java для подпункта 5.4. Метод makeMeow() находится в Main.java.
+6. Point.java для подпункта 6.2. Сравнение трёхмерных точек находится в Point3D.java в файле 3.
+7. City.java из последней работы и Main.java с точкой входа, makeMeow() и power().
+8. Клонирование результатов в Point.clone(). Ссылка также есть в приложении 8.
 
 ## Задание 1
 
